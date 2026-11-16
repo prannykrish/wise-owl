@@ -1,4 +1,4 @@
-# Wise Owl, design plan
+# Pranav Krishnan Productions, design plan
 
 Agreed 29 September 2026. This is the standard the site is held to. Change it here first, then in the code.
 
@@ -14,7 +14,7 @@ Never: taglines, "we craft stories," laurels graphics, parallax, custom cursors,
 
 ## The organizing idea
 
-**The whole studio is one numbered catalog.** Every film and record gets a number, `WO 001` onward, in release order. Films and music are one body of work with two mediums, not two portfolios. Every record page uses the same layout regardless of medium.
+**The whole studio is one numbered catalog.** Every film and record gets a number, `PK 001` onward, in release order. Films and music are one body of work with two mediums, not two portfolios. Every record page uses the same layout regardless of medium.
 
 ## Pages
 
@@ -27,13 +27,13 @@ Never: taglines, "we craft stories," laurels graphics, parallax, custom cursors,
 
 ## Logo and nav
 
-The logo is the supplied file `public/owl-head-o_red-velvet.svg`: a red velvet head with a paper face. It is used exactly as supplied, never redrawn or recolored. It appears once per screen, alone in the middle of the nav, in the manner of A24. The nav uses `public/owl-head-o_red-velvet_clear.svg`, the same shapes with the paper background removed, because the nav floats over hero images. The favicon, `public/favicon.svg`, is the same shapes with the background removed and the view cropped to the head, so the tab shows just the owl; `favicon-32.png` and `apple-touch-icon.png` are renders of it for browsers that ignore SVG icons.
+The logo is the PK monogram, `public/pk_red-velvet.svg`: the letters PK in red velvet, set in DM Serif Display like the wordmark, outlined, with no background so it can sit on a hero image. It appears once per screen, alone in the middle of the nav, in the manner of A24. The favicon, `public/favicon.svg`, is the same file; `favicon-32.png` and `apple-touch-icon.png` (on paper) are renders of it for browsers that ignore SVG icons.
 
-The site's paper and red velvet tokens are taken from the colors inside the logo file, so the logo sits on the page without a visible edge. If the logo file changes, retune those two tokens first.
+The site's paper and red velvet tokens are the logo colors, `#F3EFE6` and `#7E1B2B`. If the logo colors change, retune those two tokens first.
 
 Nav: Films and Music on the left, Honors and Studio on the right, logo centered. Its height is `--logo-h` in `src/styles/global.css`. There is no rule under the nav. Content fades out beneath it instead of hitting an edge, except on pages that open with a full-bleed image.
 
-The supplied wordmark, `public/wordmark_red-velvet.svg`, appears only in the footer. Nothing else on the page spells out the name except the footer's small text.
+The wordmark, PRANAV KRISHNAN over a widely tracked PRODUCTIONS in DM Serif Display, appears only in the footer, from `public/wordmark_pranav-krishnan_clear.svg`. `wordmark_pranav-krishnan.svg` and `.png` are the same on paper, for use off the site. Nothing else on the page spells out the name except the footer's small text.
 
 The footer mirrors the nav: catalog links left, studio links right, the wordmark alone in the middle, all in the same mono labels as the nav. Under it, one centered colophon line: email, city, established year, copyright. No headings, no rules.
 

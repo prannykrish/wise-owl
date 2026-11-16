@@ -1,8 +1,8 @@
 ---
 /**
  * The footer mirrors the nav: catalog links left, studio links right, the
- * wordmark alone in the middle, then one colophon line. The wordmark file is
- * used exactly as supplied. Contact details come from src/data/site.json.
+ * wordmark alone in the middle, then one colophon line. Contact details come
+ * from src/data/site.json.
  */
 import site from '../data/site.json';
 
@@ -25,8 +25,8 @@ const right = [
       <nav class="footer-left label" aria-label="Catalog">
         {left.map((l) => <a href={l.href}>{l.label}</a>)}
       </nav>
-      <a href="/" class="footer-mark" aria-label="Wise Owl. Back to the index.">
-        <img src="/wordmark_red-velvet.svg" alt="" width="684" height="244" loading="lazy" />
+      <a href="/" class="footer-mark" aria-label="Pranav Krishnan Productions. Back to the index.">
+        <img src="/wordmark_pranav-krishnan_clear.svg" alt="" width="1137" height="245" loading="lazy" />
       </a>
       <nav class="footer-right label" aria-label="Studio">
         {right.map((l) => <a href={l.href}>{l.label}</a>)}

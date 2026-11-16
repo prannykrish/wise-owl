@@ -14,7 +14,7 @@ export function mediumFromPath(path: string | undefined): Medium | undefined {
 
 export const workHref = (w: Work) => `/${MEDIUMS[w.data.medium].path}/${w.id}`;
 
-export const catalogNumber = (n: number) => `WO ${String(n).padStart(3, '0')}`;
+export const catalogNumber = (n: number) => `PK ${String(n).padStart(3, '0')}`;
 
 /** Every work, newest catalog number first. */
 export async function allWorks(): Promise<Work[]> {

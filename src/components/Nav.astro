@@ -1,7 +1,7 @@
 ---
 /**
  * The nav. Links split left and right, the logo alone in the middle.
- * The logo is the supplied file with only its paper background removed, so it can sit on a hero image. Never redrawn or recolored.
+ * The logo is the PK monogram, set in the wordmark's DM Serif Display, with no background so it can sit on a hero image.
  */
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 
@@ -33,8 +33,8 @@ const isActive = (href: string) => path === href || path.startsWith(`${href}/`);
         ))
       }
     </nav>
-    <a href="/" class="mark" aria-label="Wise Owl. Back to the index.">
-      <img src="/owl-head-o_red-velvet_clear.svg" alt="" width="120" height="120" />
+    <a href="/" class="mark" aria-label="Pranav Krishnan Productions. Back to the index.">
+      <img src="/pk_red-velvet.svg" alt="" width="120" height="120" />
     </a>
     <nav class="nav-right" aria-label="Studio">
       {

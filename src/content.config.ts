@@ -8,7 +8,7 @@ import { glob } from 'astro/loaders';
 const works = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/works' }),
   schema: z.object({
-    /** Catalog number. WO 001 is the first thing the studio released. */
+    /** Catalog number. PK 001 is the first thing the studio released. */
     number: z.number().int().positive(),
     title: z.string(),
     medium: z.enum(['film', 'music']),

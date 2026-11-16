@@ -1,4 +1,4 @@
-# Wise Owl
+# Pranav Krishnan Productions
 
 The studio site. Built with Astro. Every work is one markdown file.
 
@@ -40,7 +40,8 @@ Set `featured: true` on the one work that fills the first screen of the index. G
 
 - Colors and type: the tokens at the top of `src/styles/global.css`.
 - Fonts: the Google Fonts link in `src/layouts/Base.astro`.
-- The logo: `public/owl-head-o_red-velvet.svg`, as supplied. The nav uses `public/owl-head-o_red-velvet_clear.svg`, the same file with only its paper background removed so it can sit on a hero image. Its height in the nav is `--logo-h` in `global.css`. The favicon is `public/favicon.svg`, the same owl without its background. The wordmark in the footer is `public/wordmark_red-velvet.svg`.
+- The logo: `public/pk_red-velvet.svg`, the PK monogram. Its height in the nav is `--logo-h` in `global.css`. The favicon is `public/favicon.svg`, the same file. The wordmark in the footer is `public/wordmark_pranav-krishnan_clear.svg`; `wordmark_pranav-krishnan.svg` and `.png` are the same on paper, and `wordmark_pranav-krishnan_clear.png` is a transparent render. Both are set in DM Serif Display and outlined, so the font is never loaded.
+- The film credit: `public/written-directed-by_red-velvet.svg` and `.png` (transparent), "Written & Directed by: Pranav Krishnan" in Vivaldi, red velvet. For title cards; the site doesn't use it.
 - Contact details, established year and the Studio page text: `src/data/site.json`, or the Studio section of the admin.
 - Nav links: `src/components/Nav.astro`. Footer: `src/components/Footer.astro`.
 - Studio page copy: `src/pages/studio.astro`.
@@ -49,4 +50,4 @@ The design decisions are written up in `DESIGN.md`.
 
 ## Placeholders
 
-The nine entries in `src/content/works/` are real films and records by other people. They are there only to show the layout, and every one is marked `placeholder: true`. Delete them once the real catalog exists. The images in `public/stills/` are generated gradients, not real frames. The email, city and Studio text in `src/data/site.json` are placeholders too.
+The nine entries in `src/content/works/` are real films and records by other people. They are there only to show the layout, and every one is marked `placeholder: true`. Delete them once the real catalog exists. The images in `public/stills/` are generated gradients, not real frames. The city and Studio text in `src/data/site.json` are placeholders too, and so is the site URL in `astro.config.mjs`.

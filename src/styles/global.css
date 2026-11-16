@@ -1,5 +1,5 @@
 /* ---------------------------------------------------------------------------
-   Wise Owl. One palette, two typefaces, no decoration.
+   Pranav Krishnan Productions. One palette, two typefaces, no decoration.
    --------------------------------------------------------------------------- */
 
 :root {
@@ -246,7 +246,7 @@ code {
 
 .footer-mark {
   display: block;
-  width: min(60vw, 240px);
+  width: min(80vw, 400px);
   justify-self: center;
 }
 
