@@ -114,7 +114,7 @@ honors:
     body: Kookai International Film Festival
     year: 2025
 video: https://www.youtube.com/watch?v=bfMQMh0o6EU&t=5270s
-player: ""
+player: https://open.spotify.com/album/5uhmQDvhKvUVjGNZNNRz5z?si=2DYfpyC9TWqQruEJ3H3n2g
 tracklist:
   - title: Department Psycho
     duration: 2:11

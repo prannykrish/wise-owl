@@ -53,6 +53,14 @@ credits:
     names:
       - Pranav Krishnan
       - Abhinav Krishnan
+video: https://www.youtube.com/watch?v=IMX84C54Dfs&t=191s
+player: https://open.spotify.com/track/1nWiffbndRzC9akFe14T8C?si=2e177404d5f74a9a
+tracklist:
+  - title: The Beauty of Suffering (Original Motion Picture Soundtrack)
+    duration: 7:29
+links:
+  - label: Spotify
+    url: https://open.spotify.com/track/1nWiffbndRzC9akFe14T8C?si=2e177404d5f74a9a
 featured: true
 placeholder: false
 ---
