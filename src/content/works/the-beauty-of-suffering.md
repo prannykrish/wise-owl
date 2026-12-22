@@ -22,7 +22,7 @@ stills:
   - /stills/screenshot-2026-10-26-142329.png
   - /stills/screenshot-2026-10-26-142359.png
   - /stills/screenshot-2026-10-26-142421.png
-  - /stills/screenshot-2026-11-09-103505.png
+  - /stills/screenshot-2026-12-22-114809.png
 credits:
   - role: Writer
     names:
