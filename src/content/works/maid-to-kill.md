@@ -113,6 +113,15 @@ honors:
   - award: Best Feature Film [Quarter-Finalist]
     body: Kookai International Film Festival
     year: 2025
+  - award: Festival Acceptance
+    body: Brazil New Visions Film Fest
+    year: 2025
+  - award: Festival Acceptance
+    body: International Police Award Arts Festival (IPAAF)
+    year: 2025
+  - award: Festival Acceptance
+    body: Eutopia Arthouse Film Festival
+    year: 2025
 video: https://www.youtube.com/watch?v=bfMQMh0o6EU&t=5270s
 player: https://open.spotify.com/album/5uhmQDvhKvUVjGNZNNRz5z?si=2DYfpyC9TWqQruEJ3H3n2g
 tracklist:
